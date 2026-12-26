@@ -1,4 +1,4 @@
-# Harva Heru (Leuenaar)
+# Leuenaar (Harva Heru)
 
 I build AI automation for small businesses as a B2B contractor. I design the system and its rules, direct AI tools to write the code, and test every flow before it ships.
 
